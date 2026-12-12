@@ -1,0 +1,14 @@
+
+{
+  "id": "/",
+  "name": "Çek Cari Takip",
+  "short_name": "Çek",
+  "description": "Müşteri, ürün ve cari takip uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1565c0",
+  "lang": "tr"
+}
