@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "cek-app-v1";
+const CACHE_NAME = "cek-app-v2";
 
 const FILES_TO_CACHE = [
   "./",
